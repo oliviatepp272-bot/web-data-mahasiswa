@@ -1,0 +1,16 @@
+[
+  {
+    "nim": "261007",
+    "nama": "Olivia Teppong",
+    "prodi": "Informatika",
+    "semester": 5,
+    "email": "olivia.teppong@example.ac.id"
+  },
+  {
+    "nim": "2026002",
+    "nama": "Sari",
+    "prodi": "Sistem Informasi",
+    "semester": 3,
+    "email": "sari@example.ac.id"
+  }
+]
